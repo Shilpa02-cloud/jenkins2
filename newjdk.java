@@ -7,3 +7,5 @@ public class DataTypesExample {
         System.out.println("Number: " + number + ", Price: " + price);
     }
 
+
+}
